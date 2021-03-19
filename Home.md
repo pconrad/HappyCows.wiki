@@ -2,7 +2,6 @@ Welcome to the HappyCows wiki!
 
 # Attempts at getting this running
 
-So far unsuccessful, but here at least is documentation of what I've tried
 
 1) Clone repo
 2) Delete `package-lock.json` because `npm install` fails out of the box
