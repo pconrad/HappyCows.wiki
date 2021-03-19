@@ -19,3 +19,13 @@ So far unsuccessful, but here at least is documentation of what I've tried
     "dialect": "mysql"
   },
 ```
+6) Run `./bin/www` twice.   The first time, certain tables don't exist, and therefore the commands fail.  The second time, they do.
+7) Try to open on `http://localhost:8001`.   Client id and client secret aren't defined so OAuth fails.  So we try again.
+8) Create a Google OAuth Client id and Client Secret at: https://console.cloud.google.com/apis/credentials?pli=1
+
+Put in urls like this:
+
+* Authorized JavaScript origins: http://localhost:8001
+* Authorized redirect URIs: http://localhost:8001/users/auth_callback
+
+Get client id and client secret.   
